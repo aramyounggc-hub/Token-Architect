@@ -1,0 +1,5 @@
+{
+  "name": "Token Architect",
+  "description": "A centralized navigation application for managing blockchain modules including Solana, Ethereum, and Canton.",
+  "requestFramePermissions": []
+}
